@@ -1,0 +1,73 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Good morning",
+        "How are you",
+        "Hello healthcare assistant"
+      ],
+      "response": "Hello! Welcome to your healthcare assistant. How can I help you today?"
+    },
+    {
+      "tag": "symptom_question",
+      "patterns": [
+        "I have a headache",
+        "Why am I feeling dizzy",
+        "I have a fever",
+        "I am feeling tired",
+        "What should I do about my symptoms",
+        "I am not feeling well"
+      ],
+      "response": "I can provide general health information, but I cannot diagnose your condition. Please describe your symptoms, how long you have had them, and their severity. Seek medical advice for concerning symptoms."
+    },
+    {
+      "tag": "health_information",
+      "patterns": [
+        "What is dehydration",
+        "Tell me about fever",
+        "What causes headaches",
+        "Explain common health problems",
+        "What are the symptoms of dehydration"
+      ],
+      "response": "I can help explain general health information. What health topic would you like to learn about?"
+    },
+    {
+      "tag": "self_care",
+      "patterns": [
+        "How can I stay healthy",
+        "Give me health tips",
+        "How can I improve my diet",
+        "How much water should I drink",
+        "How to maintain a healthy lifestyle"
+      ],
+      "response": "Maintain a balanced diet, stay physically active, get adequate sleep, and follow good hygiene practices. Individual health needs can vary."
+    },
+    {
+      "tag": "hospital_search",
+      "patterns": [
+        "Find a hospital",
+        "Where is the nearest hospital",
+        "I need a doctor",
+        "Find nearby clinics",
+        "Show me healthcare facilities"
+      ],
+      "response": "I can help you find healthcare facilities. Please provide your city or enable location access in the hospital finder."
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Thank you bye",
+        "Talk to you later"
+      ],
+      "response": "Take care! Remember to prioritize your health."
+    }
+  ]
+}
