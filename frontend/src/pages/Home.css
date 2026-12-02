@@ -1,0 +1,147 @@
+
+.home-page {
+  min-height: 100%;
+  padding: 24px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  color: #fff;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-header h1 {
+  font-size: 25px;
+  margin: 0;
+}
+
+.home-header p {
+  color: #b9b9c4;
+  margin-top: 8px;
+}
+
+.health-icon,
+.bot-icon {
+  background: #713cf4;
+  color: white;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.chat-section {
+  flex: 1;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  background: #222229;
+  border: 1px solid #393943;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.chat-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  border-bottom: 1px solid #393943;
+}
+
+.chat-heading h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.chat-heading span {
+  display: block;
+  color: #aaaab6;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.chat-messages {
+  flex: 1;
+  min-height: 250px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.message-row.user {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  background: #393344;
+  color: #c7a8ff;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.message-bubble {
+  max-width: 80%;
+  padding: 12px 15px;
+  border-radius: 15px;
+  background: #34343e;
+  color: white;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.message-row.user .message-bubble {
+  background: #713cf4;
+}
+
+.typing-indicator {
+  color: #b9b9c4;
+  font-size: 13px;
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 10px;
+  padding: 13px;
+  border-top: 1px solid #393943;
+}
+
+.chat-input-area input {
+  flex: 1;
+  min-width: 0;
+  background: #30303a;
+  border: 1px solid #464653;
+  border-radius: 13px;
+  padding: 13px;
+  color: white;
+  outline: none;
+}
+
+.chat-input-area input:focus {
+  border-color: #9369ff;
+}
+
+.chat-input-area button {
+  border: none;
+  background: #713cf4;
+  color: white;
+  border-radius: 13px;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.chat-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

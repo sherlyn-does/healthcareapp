@@ -47,7 +47,7 @@ def chat():
     intent = model.classes_[best_index]
 
     # Reject uncertain predictions
-    if confidence < 0.35:
+    if confidence < 0.20:
         return jsonify({
             "intent": "unknown",
             "confidence": round(confidence, 3),
